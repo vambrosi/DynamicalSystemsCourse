@@ -1,0 +1,14 @@
+name = "DynamicalSystemsCourse"
+uuid = "7a35cfb7-0125-4971-9553-e487c268f1fb"
+authors = ["Vinicius Ambrosi <42151837+vambrosi@users.noreply.github.com>"]
+version = "0.1.0"
+
+[deps]
+DynamicalSystems = "61744808-ddfa-5f27-97ff-6e42cc95d634"
+MandelMakie = "e18c8c28-cd4b-4c7c-875d-43a19c5cccb0"
+Pluto = "c3e4b0f8-55cb-11ea-2926-15256bba5781"
+
+[compat]
+DynamicalSystems = "3.4.2"
+MandelMakie = "0.1.0"
+Pluto = "0.20.17"
